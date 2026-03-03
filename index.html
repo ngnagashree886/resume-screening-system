@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Screening</title>
+</head>
+<body>
+    <h2>Upload Resume</h2>
+
+    <form action="/upload" method="POST" enctype="multipart/form-data">
+        <input type="file" name="resume" required><br><br>
+
+        <textarea name="job_description" rows="10" cols="60"
+        placeholder="Paste Job Description Here..." required></textarea><br><br>
+
+        <button type="submit">Upload & Analyze</button>
+    </form>
+</body>
+</html>
